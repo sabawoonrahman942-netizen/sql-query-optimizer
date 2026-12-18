@@ -34,3 +34,12 @@ Proje 4 ana bileşenden oluşmaktadır:
 [Parser] Sözdizimi Analizi Başlatılıyor: SELECT name, age FROM Users WHERE age > 18 ORDER BY id
 [Optimizer] Maliyet Bazlı Optimizasyon Başlatılıyor...
 4. ADIM (İPTAL EDİLDİ): Sort Operation (ORDER BY id) -> 'id' Primary Key, veri zaten sıralı.
+
+## Terminalden çalıştırma
+
+JDK kuruluysa IntelliJ IDEA proje dosyalarına ihtiyaç duymadan, depo kökünde çalıştırabilirsiniz:
+
+```bash
+javac -encoding UTF-8 -d out src/proje19/*.java
+java -cp out proje19.Main
+```
